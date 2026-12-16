@@ -23,6 +23,8 @@ I fix the cause rather than throw resources at a problem, and I only ship code I
 
 ### Open Source
 
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** [#154278](https://github.com/NousResearch/hermes-agent/pull/154278) — 컨텍스트 압축 때 todo 스냅샷 뒤에 합쳐진 사용자 메시지가 지워지지 않도록 수정
+  <br><sub>Kept a user message merged after a todo snapshot from being deleted at the next compaction</sub>
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** [#149222](https://github.com/NousResearch/hermes-agent/pull/149222) — 직접 만든 [headroom](https://github.com/seongj-un/hermes-headroom) 플러그인을 공식 플러그인 카탈로그에 등록
   <br><sub>Added my headroom plugin, which keeps the agent alive on small machines, to the official plugin catalog</sub>
 - **[Louis-CFM/coucou](https://github.com/Louis-CFM/coucou)** [#872](https://github.com/Louis-CFM/coucou/pull/872) — accept나 파이프 연결이 한 번 실패해도 훅 서버가 계속 대기하도록 수정
